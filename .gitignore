@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+keys.json
+*.key
+.env
+results/*_log.txt
